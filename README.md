@@ -26,6 +26,7 @@ versionados y demos publicadas solas en GitHub Pages.
 
 | Proyecto | Qué hace | Demo |
 |---|---|---|
+| **[Vulnerabilidades con SQL](https://github.com/professionalsarmientojose96-hub/vulnerabilidades-sql)** | Base local de CVE que junta NVD, CISA KEV y FIRST EPSS en DuckDB, con consultas y hallazgos: la mitad de las vulnerabilidades explotadas se confirma en menos de una semana. En Python y SQL | — |
 | **[Inflación personal](https://github.com/professionalsarmientojose96-hub/inflacion_personal)** | Calcula tu inflación según lo que gastas de verdad y la compara con la oficial de México (INPC del INEGI). En R | [Ver →](https://professionalsarmientojose96-hub.github.io/inflacion_personal/) |
 | **[Rastreador de precios](https://github.com/professionalsarmientojose96-hub/Rastreador_precios)** | Sigue los cambios de precio de los componentes de una PC. En R | — |
 
@@ -33,7 +34,8 @@ versionados y demos publicadas solas en GitHub Pages.
 
 ### 🧰 Con qué trabajo
 
-**Lenguajes:** Python · R · PowerShell · Bash<br>
+**Lenguajes:** Python · R · SQL · PowerShell · Bash<br>
+**Datos:** DuckDB · SQL Server · window functions y CTE · NVD, CISA KEV y FIRST EPSS<br>
 **Sistemas:** Windows (Visor de eventos) · Linux (journald, systemd, syslog) · WSL<br>
 **Prácticas:** pruebas con pytest · GitHub Actions · GitHub Pages · anonimización de datos · releases LTS
 
